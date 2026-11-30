@@ -862,7 +862,7 @@ def model_to_dsbxml_element(
     Args:
         model: A honeybee Model for which an dsbXML ElementTree object will be returned.
         project_info: An optional ladybug ProjectInfo object that describes criteria
-            about the project site. When specified, this will set the BuildingOrientation
+            about the project site. When specified, this will set the SiteOrientation
             using the north defined in the project info object. If the project_info
             contains a location, this will also be used to set the latitude, longitude
             and elevation. Furthermore, all weather data attributes in the dsbXML will
@@ -1015,7 +1015,7 @@ def model_to_dsbxml(
     Args:
         model: A honeybee Model for which an dsbXML text string will be returned.
         project_info: An optional ladybug ProjectInfo object that describes criteria
-            about the project site. When specified, this will set the BuildingOrientation
+            about the project site. When specified, this will set the SiteOrientation
             using the north defined in the project info object. If the project_info
             contains a location, this will also be used to set the latitude, longitude
             and elevation. Furthermore, all weather data attributes in the dsbXML will
@@ -1103,7 +1103,7 @@ def model_to_dsbxml_file(
         model: A honeybee Model for which an dsbXML file will be written.
         output_file: The path to the XML file that will be written from the model.
         project_info: An optional ladybug ProjectInfo object that describes criteria
-            about the project site. When specified, this will set the BuildingOrientation
+            about the project site. When specified, this will set the SiteOrientation
             using the north defined in the project info object. If the project_info
             contains a location, this will also be used to set the latitude, longitude
             and elevation. Furthermore, all weather data attributes in the dsbXML will

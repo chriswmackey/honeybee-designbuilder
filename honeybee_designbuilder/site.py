@@ -86,7 +86,7 @@ def find_closest_location(target_lat, target_lon, library_path=None):
 def modify_template_for_site(xml_template, project_info):
     """Modify an ElementTree of a DesignBuilder template given a ProjectInfo object.
 
-    This involves setting the BuildingOrientation in the template using the
+    This involves setting the SiteOrientation in the template using the
     north defined in the project_info. If the project_info contains a location,
     this will also be used to set all of the location attributes and also
     set the weather data to the closest location found in the DesignBuilder
@@ -104,8 +104,8 @@ def modify_template_for_site(xml_template, project_info):
     xml_site = xml_template.find('Site')
     xml_attrs = xml_site.find('Attributes')
 
-    # set the BuildingOrientation using the north
-    xml_orient = xml_attrs.find('.//Attribute[@name="BuildingOrientation"]')
+    # set the SiteOrientation using the north
+    xml_orient = xml_attrs.find('.//Attribute[@name="SiteOrientation"]')
     xml_orient.text = str(round(project_info.north, 1))
 
     # if there is a location, use it to set all of the weather data

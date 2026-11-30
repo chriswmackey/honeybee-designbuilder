@@ -22,7 +22,7 @@ def translate():
 @click.option(
     '--project-info', '-pi', help='Full path to a ladybug ProjectInfo JSON that '
     'describes criteria about the project site. When specified, this will set the '
-    'BuildingOrientation using the north defined in the project info object. If '
+    'SiteOrientation using the north defined in the project info object. If '
     'the project info contains a location, this will also be used to set the '
     'latitude, longitude and elevation. Furthermore, all weather data attributes '
     'in the dsbXML will be set to the closest location found in the DesignBuilder '
@@ -85,7 +85,7 @@ def model_to_dsbxml(
     Args:
         model_file: Full path to a Honeybee Model file (HBJSON or HBpkl).
         project_info: Full path to a ladybug ProjectInfo JSON that describes criteria
-            about the project site. When specified, this will set the BuildingOrientation
+            about the project site. When specified, this will set the SiteOrientation
             using the north defined in the project info object. If the project_info
             contains a location, this will also be used to set the latitude, longitude
             and elevation. Furthermore, all weather data attributes in the dsbXML will
