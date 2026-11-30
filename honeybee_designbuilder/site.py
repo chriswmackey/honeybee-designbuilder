@@ -120,7 +120,7 @@ def modify_template_for_site(xml_template, project_info):
                     key = 'LocationTemplateId'
                 xml_attr = xml_attrs.find('.//Attribute[@name="{}"]'.format(key))
                 if xml_attr is not None:
-                    xml_orient.text = value
+                    xml_attr.text = value
 
         # overwrite the latitude and longitude with that specific to the project
         xml_lat = xml_attrs.find('.//Attribute[@name="Latitude"]')
